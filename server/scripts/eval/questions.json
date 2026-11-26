@@ -1,0 +1,23 @@
+[
+  { "id": "A1", "question": "Who proposed the LogP model?", "answerable": true, "pages": [15], "anyOf": ["culler"] },
+  { "id": "A2", "question": "What four parameters are used to describe a parallel system in the LogP model?", "answerable": true, "pages": [15], "allOf": ["latency", "overhead", "gap"] },
+  { "id": "A3", "question": "In LogP, what is the minimum total time to deliver a single point-to-point message so the receiver can process it?", "answerable": true, "pages": [18], "anyOf": ["o + l + o", "o+l+o", "2o + l", "2o+l", "2o + l"] },
+  { "id": "A4", "question": "What is the maximum number of messages that can be in transit in the LogP model?", "answerable": true, "pages": [18], "anyOf": ["l/g"] },
+  { "id": "A5", "question": "Who proposed the Bulk Synchronous Parallel (BSP) model?", "answerable": true, "pages": [22], "anyOf": ["valiant"] },
+  { "id": "A6", "question": "What are the three phases of a BSP superstep?", "answerable": true, "pages": [22], "allOf": ["computation", "communication", "synchroni"] },
+  { "id": "A7", "question": "In the EREW PRAM model, how many processors can access a memory location at a time?", "answerable": true, "pages": [9, 11], "anyOf": ["one processor", "only one", "a single", "single processor"] },
+  { "id": "A8", "question": "Which PRAM variant allows many processors to read at once but only one to write at a time?", "answerable": true, "pages": [9, 12], "anyOf": ["crew"] },
+  { "id": "A9", "question": "In the Common CRCW model, what must all processors writing to the same location do?", "answerable": true, "pages": [12], "anyOf": ["same value"] },
+  { "id": "A10", "question": "What is the UMA architecture also known as?", "answerable": true, "pages": [28], "anyOf": ["symmetric"] },
+  { "id": "A11", "question": "What are some applications of UMA systems?", "answerable": true, "pages": [29], "anyOf": ["database server", "desktop", "educational", "multi-core"] },
+  { "id": "A12", "question": "Which example systems use the NUMA architecture?", "answerable": true, "pages": [31], "anyOf": ["sgi", "cray", "bbn"] },
+  { "id": "A13", "question": "What does NORMA stand for and how do its processors communicate?", "answerable": true, "pages": [34], "anyOf": ["message passing"] },
+  { "id": "A14", "question": "What happens in COMA when a processor has a cache miss?", "answerable": true, "pages": [32, 35], "anyOf": ["other processors", "other processor", "global memory pool"] },
+
+  { "id": "U1", "question": "What is the syntax of the MPI_Bcast function?", "answerable": false },
+  { "id": "U2", "question": "How does the Raft consensus algorithm elect a leader?", "answerable": false },
+  { "id": "U3", "question": "What is the price of an NVIDIA H100 GPU?", "answerable": false },
+  { "id": "U4", "question": "Who is the vice chancellor of Chandigarh University?", "answerable": false },
+  { "id": "U5", "question": "What is the formula for Amdahl's law of speedup?", "answerable": false },
+  { "id": "U6", "question": "What is the time complexity of merge sort?", "answerable": false }
+]

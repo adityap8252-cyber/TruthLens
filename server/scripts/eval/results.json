@@ -1,0 +1,277 @@
+{
+  "summary": {
+    "document": "sample.pdf",
+    "pages": 45,
+    "chunks": 44,
+    "chatModel": "llama3.2:3b",
+    "embedModel": "nomic-embed-text",
+    "uploadResponseMs": 126,
+    "ingestSeconds": 9.2,
+    "answerable": 14,
+    "unanswerable": 6,
+    "correctCitationPage": "100% (14/14)",
+    "correctPageAndContent": "100% (14/14)",
+    "wronglyRefused": "0% (0/14)",
+    "correctRefusals": "100% (6/6)",
+    "medianLatencySeconds": 13.6
+  },
+  "rows": [
+    {
+      "id": "A1",
+      "question": "Who proposed the LogP model?",
+      "answerable": true,
+      "latencyMs": 22378,
+      "pageOk": true,
+      "contentOk": true,
+      "citedPages": [
+        15,
+        17
+      ],
+      "outcome": "PASS",
+      "answer": "David Culler and his team"
+    },
+    {
+      "id": "A2",
+      "question": "What four parameters are used to describe a parallel system in the LogP model?",
+      "answerable": true,
+      "latencyMs": 10891,
+      "pageOk": true,
+      "contentOk": true,
+      "citedPages": [
+        15,
+        14,
+        17
+      ],
+      "outcome": "PASS",
+      "answer": "Latency (L), Overhead (O), Gap (G), and Number of Processors (P)"
+    },
+    {
+      "id": "A3",
+      "question": "In LogP, what is the minimum total time to deliver a single point-to-point message so the receiver can process it?",
+      "answerable": true,
+      "latencyMs": 13533,
+      "pageOk": true,
+      "contentOk": true,
+      "citedPages": [
+        18,
+        17
+      ],
+      "outcome": "PASS",
+      "answer": "The minimum total time required to deliver a single point-to-point message and let the receiver process it is (o + L + o)."
+    },
+    {
+      "id": "A4",
+      "question": "What is the maximum number of messages that can be in transit in the LogP model?",
+      "answerable": true,
+      "latencyMs": 5046,
+      "pageOk": true,
+      "contentOk": true,
+      "citedPages": [
+        18,
+        17
+      ],
+      "outcome": "PASS",
+      "answer": "The maximum number of messages in transit is represented by the formula L/G, where L is the latency and G is the gap parameter."
+    },
+    {
+      "id": "A5",
+      "question": "Who proposed the Bulk Synchronous Parallel (BSP) model?",
+      "answerable": true,
+      "latencyMs": 11411,
+      "pageOk": true,
+      "contentOk": true,
+      "citedPages": [
+        22
+      ],
+      "outcome": "PASS",
+      "answer": "Leslie Valiant"
+    },
+    {
+      "id": "A6",
+      "question": "What are the three phases of a BSP superstep?",
+      "answerable": true,
+      "latencyMs": 6831,
+      "pageOk": true,
+      "contentOk": true,
+      "citedPages": [
+        23,
+        22,
+        25
+      ],
+      "outcome": "PASS",
+      "answer": "Local Computation, Communication, Synchronization"
+    },
+    {
+      "id": "A7",
+      "question": "In the EREW PRAM model, how many processors can access a memory location at a time?",
+      "answerable": true,
+      "latencyMs": 12705,
+      "pageOk": true,
+      "contentOk": true,
+      "citedPages": [
+        9,
+        3
+      ],
+      "outcome": "PASS",
+      "answer": "Only one processor may read or write a location at a time."
+    },
+    {
+      "id": "A8",
+      "question": "Which PRAM variant allows many processors to read at once but only one to write at a time?",
+      "answerable": true,
+      "latencyMs": 13763,
+      "pageOk": true,
+      "contentOk": true,
+      "citedPages": [
+        9,
+        10,
+        12
+      ],
+      "outcome": "PASS",
+      "answer": "CREW"
+    },
+    {
+      "id": "A9",
+      "question": "In the Common CRCW model, what must all processors writing to the same location do?",
+      "answerable": true,
+      "latencyMs": 16847,
+      "pageOk": true,
+      "contentOk": true,
+      "citedPages": [
+        12,
+        9,
+        11,
+        10,
+        3
+      ],
+      "outcome": "PASS",
+      "answer": "all processors must write the same value"
+    },
+    {
+      "id": "A10",
+      "question": "What is the UMA architecture also known as?",
+      "answerable": true,
+      "latencyMs": 13041,
+      "pageOk": true,
+      "contentOk": true,
+      "citedPages": [
+        28,
+        29,
+        26
+      ],
+      "outcome": "PASS",
+      "answer": "Symmetric multiprocessor systems"
+    },
+    {
+      "id": "A11",
+      "question": "What are some applications of UMA systems?",
+      "answerable": true,
+      "latencyMs": 9805,
+      "pageOk": true,
+      "contentOk": true,
+      "citedPages": [
+        28,
+        29
+      ],
+      "outcome": "PASS",
+      "answer": "Desktop multiprocessor systems, multi-core processors, database servers, educational laboratory systems, and small parallel computers."
+    },
+    {
+      "id": "A12",
+      "question": "Which example systems use the NUMA architecture?",
+      "answerable": true,
+      "latencyMs": 15033,
+      "pageOk": true,
+      "contentOk": true,
+      "citedPages": [
+        31,
+        30,
+        42
+      ],
+      "outcome": "PASS",
+      "answer": "SGI Origin 3000, Cray supercomputers, BBN TC-2000"
+    },
+    {
+      "id": "A13",
+      "question": "What does NORMA stand for and how do its processors communicate?",
+      "answerable": true,
+      "latencyMs": 21811,
+      "pageOk": true,
+      "contentOk": true,
+      "citedPages": [
+        34,
+        42
+      ],
+      "outcome": "PASS",
+      "answer": "NORMA stands for No Remote Memory Access. In NORMA, processors communicate through message passing over an interconnection network, with data sharing occurring only through communication networks."
+    },
+    {
+      "id": "A14",
+      "question": "What happens in COMA when a processor has a cache miss?",
+      "answerable": true,
+      "latencyMs": 25049,
+      "pageOk": true,
+      "contentOk": true,
+      "citedPages": [
+        32,
+        35
+      ],
+      "outcome": "PASS",
+      "answer": "The request is sent to other processors' caches or to a global memory pool."
+    },
+    {
+      "id": "U1",
+      "question": "What is the syntax of the MPI_Bcast function?",
+      "answerable": false,
+      "latencyMs": 19914,
+      "correctRefusal": true,
+      "outcome": "PASS",
+      "answer": "Insufficient evidence: The selected documents do not contain enough information to answer this question."
+    },
+    {
+      "id": "U2",
+      "question": "How does the Raft consensus algorithm elect a leader?",
+      "answerable": false,
+      "latencyMs": 19914,
+      "correctRefusal": true,
+      "outcome": "PASS",
+      "answer": "Insufficient evidence: The selected documents do not contain enough information to answer this question."
+    },
+    {
+      "id": "U3",
+      "question": "What is the price of an NVIDIA H100 GPU?",
+      "answerable": false,
+      "latencyMs": 10612,
+      "correctRefusal": true,
+      "outcome": "PASS",
+      "answer": "Insufficient evidence: The selected documents do not contain enough information to answer this question."
+    },
+    {
+      "id": "U4",
+      "question": "Who is the vice chancellor of Chandigarh University?",
+      "answerable": false,
+      "latencyMs": 7969,
+      "correctRefusal": true,
+      "outcome": "PASS",
+      "answer": "Insufficient evidence: The selected documents do not contain enough information to answer this question."
+    },
+    {
+      "id": "U5",
+      "question": "What is the formula for Amdahl's law of speedup?",
+      "answerable": false,
+      "latencyMs": 21680,
+      "correctRefusal": true,
+      "outcome": "PASS",
+      "answer": "Insufficient evidence: The selected documents do not contain enough information to answer this question."
+    },
+    {
+      "id": "U6",
+      "question": "What is the time complexity of merge sort?",
+      "answerable": false,
+      "latencyMs": 16516,
+      "correctRefusal": true,
+      "outcome": "PASS",
+      "answer": "Insufficient evidence: The selected documents do not contain enough information to answer this question."
+    }
+  ]
+}
