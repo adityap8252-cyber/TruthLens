@@ -99,24 +99,4 @@ npm test
 | `POST` | `/api/compare` | Protected | Compare two document versions (`docIdA` vs `docIdB`) & save result |
 | `GET` | `/api/compare/history` | Protected | List saved document comparisons |
 
----
 
-## Screenshots & Demo
-
-> Add your own screenshots or a short screen recording under `docs/screenshots/` before pushing to GitHub:
->
-> - `docs/screenshots/vault.png` — PDF Vault with async `processing` → `ready` status & Page Inspector
-> - `docs/screenshots/ask-ai.png` — Cited Q&A response + Insufficient-Evidence guardrail
-> - `docs/screenshots/compare.png` — Version A vs Version B sentence-level diff & summary
-> - `docs/screenshots/demo.mp4` (or `.gif`) — 60-second walkthrough of upload → Q&A → compare
-
----
-
-## Roadmap
-
-- [x] **Week 1:** Project setup, Docker Compose, MongoDB, `HttpOnly` JWT Auth, Protected Dashboard shell
-- [x] **Week 2:** Secure PDF upload (`multer` + `%PDF-` magic-byte check), page-by-page extraction (`pdfjs-dist`), Document CRUD & Page Inspector
-- [x] **Week 3:** Ollama integration (`nomic-embed-text`), page-aware chunking with overlap, vector embeddings in MongoDB
-- [x] **Week 4:** Cosine similarity retrieval, grounded Q&A with page citations, two-layer insufficient-evidence gate
-- [x] **Week 5:** Document version comparison (`v1` vs `v2` sentence diff + AI summary with page citations)
-- [x] **Week 6:** Unit & security tests (`node:test`), Dashboard polish, portfolio README
